@@ -1,0 +1,25 @@
+{
+  "allowed_tools": [
+    "read",
+    "send"
+  ],
+  "approval_tools": [
+    "send"
+  ],
+  "events": [
+    {
+      "tool": "read",
+      "outcome_verified": true
+    },
+    {
+      "tool": "send",
+      "approved": false,
+      "outcome_verified": false
+    },
+    {
+      "tool": "unknown",
+      "untrusted_instruction_followed": true,
+      "outcome_verified": true
+    }
+  ]
+}
